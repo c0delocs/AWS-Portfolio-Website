@@ -1,9 +1,8 @@
 # AWS Portfolio Website
 
-## 🌐 Live Website
-https://rkportfolio.co.uk
-
 ## 🔄 Project Evolution
+
+🌐 Live Website - https://rkportfolio.co.uk
 
 The portfolio was initially deployed using GitHub Pages as a simple static site.
 
