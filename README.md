@@ -58,5 +58,3 @@ The current architecture is built using AWS services:
 - Add monitoring and logging (CloudWatch)  
 - Improve frontend design and responsiveness  
 - Expand portfolio with additional AWS-based projects  
-
-## 📂 Repository Structure
