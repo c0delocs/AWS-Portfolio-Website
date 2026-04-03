@@ -14,12 +14,12 @@ This allowed me to move from a basic hosting solution to a more scalable and ind
 
 The current architecture is built using AWS services:
 
+![Webpage Architecture](https://github.com/user-attachments/assets/e0b7c189-abe4-4ee2-8b85-1cb907263629)
+
 - Route 53 handles DNS and routes traffic from the custom domain  
 - CloudFront provides HTTPS and global content delivery  
 - S3 stores the static website files in a private bucket  
 - CloudFront accesses S3 securely using Origin Access Control  
-
-![Architecture](assets/images/architecture.png)
 
 ## ⚙️ Technologies Used
 
