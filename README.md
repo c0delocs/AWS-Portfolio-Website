@@ -1,7 +1,5 @@
 # AWS Portfolio Website
 
-This project showcases my personal portfolio website, originally hosted on GitHub Pages and later migrated to AWS to improve scalability, performance, and security.
-
 ## 🌐 Live Website
 https://rkportfolio.co.uk
 
